@@ -3,7 +3,7 @@ ExtroPlanner, is a project designed to help event organizers plan outdoor events
 
 Using historical weather data in Bangkok, ExtroPlanner aims to help organizers predict rainfall and harsh weather conditions to determine if an event should be conducted during the timeframe and what equipment they should prepare.
 
-# Data sources:
+# Data sources
 ## Primary data source(s):
 - Temperature and humidity sensor (KY-015) for measuring real time temperature and humidity
 - CO sensor (MQ-9) for measuring CO levels
@@ -11,7 +11,7 @@ Using historical weather data in Bangkok, ExtroPlanner aims to help organizers p
 ## Secondary data source(s):
 - [Open weather API](https://openweathermap.org/) for weather data in Thailand.
  
-# Scope:
+# Scope
 ## Main Features:
 ### APIs to be provided to users
 - Calculated risk of heatstroke based on predicted weather conditions
@@ -19,7 +19,8 @@ Using historical weather data in Bangkok, ExtroPlanner aims to help organizers p
 - Predicted rainfall and impact based on predicted weather conditions.
 - Descriptive statistics (Min-max and Avg) for weather conditions (temperature, CO, humidity/rainfall) in the area.
 - Predicted values for weather conditions in the area up to 1 week in advance.
-### Web Application
+
+### Web Application:
 - Charts (line, pie, bar) to visualize historical and predicted weather data
 - Event advisor, to notify the impact of weather conditions such as:
   - Risk of heatstroke and current heat index.
@@ -28,3 +29,12 @@ Using historical weather data in Bangkok, ExtroPlanner aims to help organizers p
 
 ## Optional features for staged release
 - Real time forecasting for weather conditions 1 day in the future.
+
+## Known constraints
+- Real time data is always changing, especially weather data which can shift very rapidly making accurate weather predictions hard.
+- The initial data collected spans only a short period which can have noise, missing data, or local biases
+  - Due to the small timeframe of the data it is impossible to account for annual seasonality.
+  - Predictions for larger timeframes require a larger scale of data (daily averages over many months).
+- The pre-trained model is trained on a specific location, which may overfit the model on the location's data.
+- The MQ-9 sensor's sensitivity for CO ranges from 10-10000 ppm which makes it unfit for an early warning system.
+
