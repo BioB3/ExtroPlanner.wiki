@@ -29,6 +29,7 @@ Using historical weather data in Bangkok, ExtroPlanner aims to help organizers p
 
 ## Optional features for staged release
 - Real time forecasting for weather conditions 1 day in the future.
+- Support for weekly, monthly, and annual weather predictions.
 
 ## Known constraints
 - Real time data is always changing, especially weather data which can shift very rapidly making weather predictions have an innate inaccuracy.
