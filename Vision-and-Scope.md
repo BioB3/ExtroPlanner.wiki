@@ -15,7 +15,7 @@ Using historical weather data in Bangkok, ExtroPlanner aims to help organizers p
 ## Main Features:
 ### APIs to be provided to users
 - Calculated risk of heatstroke based on predicted weather conditions
-- Report current levels of CO in the area where the event is planned
+- Reported current levels of CO in the area where the event is planned
 - Predicted rainfall and impact based on predicted weather conditions.
 - Descriptive statistics (Min-max and Avg) for weather conditions (temperature, CO, humidity/rainfall) in the area.
 - Predicted values for weather conditions in the area up to 1 week in advance.
