@@ -35,6 +35,7 @@ Using historical weather data in Bangkok, ExtroPlanner aims to help organizers p
 - Real time data is always changing, especially weather data which can shift very rapidly making weather predictions have an innate inaccuracy.
 - The initial data collected spans only a short period which can have noise, missing data, or local biases
   - Due to the small timeframe of the data it is impossible to account for annual seasonality.
+  - Due to the daily seasonality of the data, predictions can only be based on an hourly basis.
   - Predictions for larger timeframes require a larger scale of data (daily averages over many months).
 - The pre-trained model is trained on a specific location, which may overfit the model on the location's data.
 - The MQ-9 sensor's sensitivity for CO ranges from 10-10000 ppm which makes it unfit for an early warning system.
