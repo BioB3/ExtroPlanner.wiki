@@ -34,12 +34,13 @@ The objective of this test plan, is to verify that the historical weather API en
 - The testing is concluded and there are no functional bugs
 - No major bug reports are left open in the Github bug tracker.
 
-## Test Scenario
-<TODO>
+## Test Scenario: View past weather statistics
+## Web UI
+### Test Cases:
 
-## Test cases
-<TODO>
+## API
+### Test Cases:
 
-## Test Report
+## Test plan Report
 
 [Link to test report](https://docs.google.com/document/d/1R1f1p7bK2W9ob9m_zBvFNJ4xGYl_A7ocnLWS30o-0SI/edit?usp=sharing)
