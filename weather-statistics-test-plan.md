@@ -2,7 +2,7 @@
 The objective of this test plan, is to verify that the historical weather API endpoints and related frontend components function as specified in the functional requirements.
 
 ## Features to be tested
-### API
+### API Overview
 - ```/weather```: Return the latest weather data for the given location. If a datetime is specified returns the closest weather data for the given location
 - ```/weather/last```: Return the weather data from the previous x days
 
