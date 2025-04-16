@@ -3,7 +3,7 @@ Welcome to the ExtroPlanner wiki!
 
 ## List of project documents:
 - [[Vision and Scope]]
-- [[Test Plan]]
+- [[Test Plans]]
 
 ### UML Diagrams
 - [[Class Diagram]]
