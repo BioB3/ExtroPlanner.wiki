@@ -3,8 +3,8 @@ The objective of this test plan, is to verify that the historical weather API en
 
 ## Features to be tested
 ### API Overview
-- ```/weather```: Return the latest weather data for the given location. If a datetime is specified returns the closest weather data for the given location
-- ```/weather/last```: Return the weather data from the previous x days
+- ```/weather```: Return the latest weather data for the given location. If a datetime is specified returns the closest weather data for the given location.
+- ```/weather/last```: Return the weather data from the previous x days.
 
 - ```/weather/aggregate```: Return the average weather conditions from the previous x days.
 
@@ -24,11 +24,15 @@ The objective of this test plan, is to verify that the historical weather API en
 ## Testing levels and testing types
 ### Testing levels
 - Unit testing
-- System testing
+- Integration testing
 - Acceptance testing
 ### Testing types
 - Unit tests
 - End to end tests
+
+## Entry criteria
+- The Test cases and documentation have been created.
+- A working version of the software is available.
 
 ## Exit criteria
 - The testing is concluded and there are no functional bugs
