@@ -1,5 +1,5 @@
 # Objectives
-The objective of this test plan, is to verify that the historical weather API endpoints and related frontend components function as specified in the functional requirements.
+The objective of this test plan, is to verify that the historical weather API endpoints provide correct data with error handling as well as verify that related frontend components display correct data.
 
 ## Features to be tested
 ### API Overview
