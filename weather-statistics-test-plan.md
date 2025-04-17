@@ -33,10 +33,11 @@ The objective of this test plan, is to verify that the historical weather API en
 ## Entry criteria
 - The Test cases and documentation have been created.
 - A working version of the software is available.
+- The database has sufficient data for testing
 
 ## Exit criteria
 - The testing is concluded and there are no functional bugs
-- No major bug reports are left open in the Github bug tracker.
+- All major bugs reported by the test cases are fixed in a bugfix branch
 
 ## Test Scenario: View past weather statistics
 ## Web UI
