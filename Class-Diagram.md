@@ -1,4 +1,4 @@
 ## The App Class Diagram
-![AppClassDiagram](https://github.com/user-attachments/assets/91e82b71-8d8b-4895-af72-57be53cf71e3)
+![AppClassDiagram](https://github.com/user-attachments/assets/c40a7e53-694a-4987-9592-9debb17704da)
 ## API Class Diagram
-![APIClassDiagram](https://github.com/user-attachments/assets/8c345ebb-6f6e-4bbd-98c2-0ae29ca79378)
+![APIClassDiagram](https://github.com/user-attachments/assets/15e11597-1783-48ec-9365-25b2d9c5a3bd)
