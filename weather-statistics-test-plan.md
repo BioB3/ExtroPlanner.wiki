@@ -25,7 +25,7 @@ The objective of this test plan, is to verify that the historical weather API en
 ### Testing levels
 - Unit testing
 - Integration testing
-- Acceptance testing
+- System testing
 ### Testing types
 - Unit tests
 - End to end tests
@@ -37,15 +37,7 @@ The objective of this test plan, is to verify that the historical weather API en
 
 ## Exit criteria
 - The testing is concluded and there are no functional bugs
-- All major bugs reported by the test cases are fixed in a bugfix branch
+- All major bugs reported by the test cases are documented in the test report and fixed in a bugfix branch
 
-## Test Scenario: View past weather statistics
-## Web UI
-### Test Cases:
-
-## API
-### Test Cases:
-
-## Test plan Report
-
+## Test Report
 [Link to test report](https://docs.google.com/document/d/1R1f1p7bK2W9ob9m_zBvFNJ4xGYl_A7ocnLWS30o-0SI/edit?usp=sharing)
