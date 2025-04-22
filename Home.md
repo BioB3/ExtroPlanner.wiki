@@ -9,3 +9,6 @@ Welcome to the ExtroPlanner wiki!
 - [[Class Diagram]]
 - [[Use case Diagram]]
 - [[Sequence Diagram]]
+
+## Installation
+- [[Database Schema]]
